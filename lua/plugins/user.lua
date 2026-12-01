@@ -42,8 +42,8 @@ return {
     end,
   },
   {
-    -- "NeogitOrg/neogit",
-    "fang2hou/neogit",
+    "NeogitOrg/neogit",
+    -- "fang2hou/neogit",
     dependencies = {
       { "nvim-lua/plenary.nvim" },
     },
